@@ -1,5 +1,7 @@
 # AgroGest
 
+Private repository: https://github.com/rodrigo-Space/agrogest
+
 **Status:** Pending team authorization
 
 ## Scope

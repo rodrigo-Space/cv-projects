@@ -1,5 +1,7 @@
 # Agent-Aware Lab
 
+Repository: https://github.com/rodrigo-Space/agent-aware-lab
+
 **Status:** Planned: defensive study
 
 ## Goal

@@ -1,5 +1,7 @@
 # Car Detailing Company Website
 
+Private repository: https://github.com/rodrigo-Space/car-detailing-website
+
 **Status:** Pending client authorization
 
 ## Scope

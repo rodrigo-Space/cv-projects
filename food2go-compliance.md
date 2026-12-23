@@ -1,5 +1,7 @@
 # RGPD/NIS2 Compliance Plan - Food2Go
 
+Private repository: https://github.com/rodrigo-Space/food2go-compliance-plan
+
 **Status:** Pending COC availability and authorization
 
 ## Scope
