@@ -1,6 +1,6 @@
 # CV Projects
 
-Portfolio index for projects and practical studies under development. Entries are deliberately separated from claims that require client, team, or academic authorization.
+Portfolio index for projects and practical studies. Entries that need client, team, or academic approval are not presented as completed work.
 
 ## Projects
 
@@ -14,4 +14,4 @@ Portfolio index for projects and practical studies under development. Entries ar
 
 ## Portfolio rule
 
-Nothing marked **Pending authorization** is published as a completed client or team project. No offensive framework, credential, private team source, or confidential assessment is included.
+No offensive framework, credential, private team source, or confidential assessment is included. A project marked **Pending authorization** remains a planned entry until the required permission is confirmed.

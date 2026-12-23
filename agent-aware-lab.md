@@ -1,6 +1,6 @@
 # Agent-Aware Lab
 
-**Status:** Planned — defensive study
+**Status:** Planned: defensive study
 
 ## Goal
 
